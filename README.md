@@ -35,18 +35,13 @@ python app.py
 ## Pruebas con Postman
 
 ### 1. Registrar Estudiante (POST)
-- **URL**: `http://127.0.0.1:5000/estudiantes`
-- **Body (JSON)**:
-```json
-{
-    "nombre": "Juan Perez",
-    "carrera": "Ingeniería",
-    "semestre": 5
-}
-```
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/8be86ee5-22f2-40aa-8f76-661d880b59e4" />
+
 
 ### 2. Listar Estudiantes (GET)
-- **URL**: `http://127.0.0.1:5000/estudiantes`
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/669a5e49-d4f7-418c-adfc-4b45f480517c" />
+
 
 ### 3. Eliminar Estudiante (DELETE)
-- **URL**: `http://127.0.0.1:5000/estudiantes/1`
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/4c24c927-1568-42c0-a1a7-779c01b4a49a" />
+
